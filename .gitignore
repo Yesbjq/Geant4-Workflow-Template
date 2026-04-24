@@ -1,0 +1,23 @@
+# Build output
+build/
+
+# Runtime data
+run_time/
+logs/
+*.root
+*.csv
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Common editor and temp files
+*~
+*.swp
+*.tmp
+.DS_Store
+
+# Local agent marker
+.codex
